@@ -1,0 +1,86 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f4f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #222;
+}
+
+h2 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #2563eb;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.cell {
+    height: 90px;
+    font-size: 35px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    background: #e9edf3;
+    cursor: pointer;
+    color: #222;
+}
+
+.cell:hover {
+    background: #dce4f0;
+}
+
+.score {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+#restart {
+    padding: 12px 22px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+#restart:hover {
+    background: #1d4ed8;
+}
+
+@media (max-width: 400px) {
+    .cell {
+        height: 75px;
+    }
+}
